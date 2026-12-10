@@ -3,5 +3,6 @@ Allow: /
 Allow: /lp/
 Allow: /v2/
 Allow: /termos-e-condicoes/
+Allow: /politica-de-privacidade/
 
 Sitemap: https://www.filazeroitalia.com.br/sitemap.xml
